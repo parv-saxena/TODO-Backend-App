@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Todo</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">Your list</p>
+        <h1>Todo</h1>
+        <p class="summary" id="summary">Loading...</p>
+      </header>
+
+      <form id="add-form" class="composer">
+        <label>
+          Title
+          <input name="title" type="text" placeholder="What needs doing?" maxlength="120" required />
+        </label>
+        <label>
+          Notes
+          <textarea name="description" rows="2" placeholder="Optional details" maxlength="500"></textarea>
+        </label>
+        <button type="submit">Add task</button>
+      </form>
+
+      <div class="toolbar">
+        <div id="filters" class="filters" role="tablist">
+          <button type="button" data-filter="all" class="active">All</button>
+          <button type="button" data-filter="open">Open</button>
+          <button type="button" data-filter="done">Done</button>
+        </div>
+        <p id="status" class="status" role="status"></p>
+      </div>
+
+      <ul id="list" class="list"></ul>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
