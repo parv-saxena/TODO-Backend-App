@@ -20,7 +20,9 @@ connectDB();
 //routes
 app.use('/api',todoRoutes);
 
-
+app.get('/',(req,res)=>{
+    res.send('hello world')
+})
 
 app.get('/add',(req,res)=>{
     res.send('to do list add')
